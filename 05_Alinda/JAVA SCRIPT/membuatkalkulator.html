@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulatorpenjualan</title>
+</head>
+<body>
+    <h2>Kalkulator Penjumlahan</h2>
+
+    <input type="number" id="inputA" placeholder="Angka A">
+    <span> + </span>
+    <input type="number" id="inputB" placeholder="Angka B">
+
+    <button onclick="hitung()">Hitung</button>
+
+    <h3 id="hasilteks">Hasil akan mumcul disini</h3>
+
+    <script>
+        function hitung() {
+            // Mengambil elemen input berdasarkan ID
+            let a = document.getElementById("inputA").value;
+            let b = document.getElementById("inputB").value;
+
+            // Melakukan perhitungan 
+            let total = Number(a) + Number(b);
+
+            // Menampilkan hasil kedalam HTML (h3)
+            document.getElementById("hasilteks").innerText = "Hasilnya " + total;
+        }
+    </script>
+</body>
+</html>

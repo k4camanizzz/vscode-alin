@@ -1,0 +1,24 @@
+body{
+    background-color: #964b00;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+}
+
+#wrap{
+    border: radius white 1px;
+    background-color: #e4c0a8;
+    padding: 10px 10px 10px 10px;
+    width: 360px;
+    margin: auto;
+    text-align: center;
+}
+
+.gambar{
+    border-radius: 50%;
+}
+
+#isi{
+    font-weight: bold;
+}

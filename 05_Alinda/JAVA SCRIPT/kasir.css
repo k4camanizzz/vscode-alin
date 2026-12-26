@@ -1,0 +1,32 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(211, 255, 182);
+
+}
+
+.kotak{
+    background-color: rgb(22, 95, 38);
+    width: 250px ;
+    margin: auto;
+    border: solid;
+    padding: 10px 10px 10px 10px ;
+    border-radius: 5px ;
+    border: 1px solid;
+}
+
+button{
+    margin: auto ;
+    background-color: #ccff90;
+}
+
+input{
+    width: 225px ;
+    display: block;
+    margin-bottom: 15px;
+    padding: 0 10px 0 10px;
+}
+
+h2{
+    margin-top: 0;
+    color: #dcedc8;
+}

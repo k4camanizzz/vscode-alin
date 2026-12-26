@@ -1,0 +1,18 @@
+body {
+    font-family: Arial;
+    background: #eef;
+}
+
+.container {
+    width: 400px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+button {
+    padding: 8px;
+    margin: 5px;
+}

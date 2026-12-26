@@ -1,0 +1,42 @@
+body{
+    background-color: rgb(98, 230, 94);
+    display:flex; width: 100vw; height: 100vh; justify-content: center; align-items: center;
+}
+#wrap{
+    background-color: white;
+    width: 350px;
+    border-radius: 20px;
+    padding: 0 0 0 0;
+    text-align: center;
+}
+
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: 30px;
+    padding: 20px 5px 0 5px;
+}
+p{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+#Daftar{
+    background-color: rgb(0, 238, 255);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+#Daftar:hover{
+    text-decoration: none;
+    color: brown;
+}
+
+#Daftar{
+    text-decoration: none;
+    color: rgb(14, 81, 139);
+}
+
+#Daftar:hover{
+    background-color: bisque;
+}

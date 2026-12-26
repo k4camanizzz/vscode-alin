@@ -1,0 +1,49 @@
+#wrap{
+    width: 1000px;
+    margin: auto; /*memindahkan konten di tengah*/
+}
+
+#menu{
+    width: 1000px;
+    background-color: rgb(228, 168, 58);
+    height: 30px;
+}
+
+#menu li /*ini bisa ul atau li. karena ada di dalaml*/{
+    display: inline; /*membuat menu secara horizontal atau lurus*/
+}
+
+#menu a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0 0 0 100px; /*mengatur jarak*/
+}
+
+#kontenkiri{
+    float: left;
+    width: 710px; /*tidak boleh lebih dari 1000px*/
+    background-color: rgb(255, 235, 167);
+    text-align: justify;
+    padding: 0 10px 0 10px;
+}
+
+#kontenkanan{
+    float: right;
+    width: 250px;
+    background-color:  rgb(255, 235, 167);
+    text-align: justify;
+    padding: 0 10px 0 10px;
+}
+
+#footer{
+    background: url(images/bgbiru.jpeg) repeat-x;
+    clear: both; /*menghapus sisa-sisa div yang ada diatasnya agar mau turun, khusus footer*/
+    width: 1000px;
+    height: 30px;
+}
+
+#menu a:hover{
+    color: red;
+    text-decoration: underline;
+}

@@ -1,0 +1,26 @@
+body{
+    background-color: gray;
+}
+
+#wrap{
+    background-color: white;
+    width: 500px;
+    margin: auto;
+    border: solid;
+    padding: - 0 0 10px;
+}
+
+h2{
+    text-align: center;
+    color: rgb(0, 0, 0);
+    font-size: 35px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+label{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+button{
+    background-color: coral;
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" type="text/css" a href="diskon.css">
+        <title>Kalkulator Diskon</title>
+    </head>
+    <body>
+    <div id="wrap">
+        <div id="judul">
+        <h2>Kalkulator Diskon</h2>
+        </div>
+
+        <label for="harga">Harga Barang (RP):</label><br>
+        <input type="number" id="harga" placeholder="Contoh: 10000"><p></p>
+        <label for="diskon">Diskon (%):</label><br>
+        <input type="number" id="diskon" placeholder="Contoh: 20">
+        <p>
+        <button onclick="hitung()">Hitung Harga Akhir</button>
+        </p>
+
+        <p id="displayPotongan"></p>
+        <p id="displayHarga"></p>
+
+        <script>
+            function hitung() {
+                let inputharga= document.getElementById("harga").value;
+                let inputdiskon = document.getElementById("diskon").value;
+
+                let harga = inputharga;
+                let diskon = inputdiskon;
+
+                let potongan = harga * (diskon / 100);
+                let akhir = harga - potongan;
+                
+                let template1 = "Potongan Harga: Rp ";
+                let template2 = "Harga yang harus dibayar: ";
+                document.getElementById('displayPotongan').innerHTML = template1 + potongan;
+                document.getElementById('displayHarga').innerHTML = template2 + akhir;
+            }
+        </script>
+    </div>
+    </body>
+</html>

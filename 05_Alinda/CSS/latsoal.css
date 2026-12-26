@@ -1,0 +1,77 @@
+body{
+    width: 1000px;
+    margin: auto;
+    background: url(images/bgputih.jpeg);
+}
+
+h1{
+    color: #6eaa5e;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 0;
+}
+
+h2{
+   color: #6eaa5e;
+    font-size: 15px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 0;
+   
+}
+
+p{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #6eaa5e;
+}
+#header{
+    margin: 20px 0 -40px 0;
+}
+
+#menu{
+    width: 1000px;
+    height: 35px;
+    text-align: right;
+    margin: auto;
+    
+}
+
+#menu li{
+    display: inline; 
+}
+
+#menu a{
+    color: #6eaa5e;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0 0 0 10px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+#kontenluruh{
+    width: 1000px;
+    border: dotted #6eaa5e 2px;
+    height: 320px;
+}
+
+#konten{
+    float: left;
+    width: 710px;
+    background-color:white;
+    text-align: justify;
+    padding: 0 10px 0 10px;
+}
+
+#konten2{
+    float: right;
+    width: 250px;
+    background-color: white;
+    text-align: justify;
+    padding: 0 10px 0 10px;
+}
+
+#footer{
+    width: 1000px;
+    text-align: center;
+}
+
+#footer p{}
+

@@ -1,0 +1,69 @@
+body{
+    background: url(images/bg3.jpg);
+}
+
+#wrap{
+    width: 750px;
+    margin:auto; /*meletakkan halaman web ke tengah/tulisannya*/
+}
+
+#header{
+    border: solid brown 1px; /*memberi border dan warna*/
+    background-color: brown;
+    padding: 10px 10px 10px 10px; /*atas kanan bawah kiri*/
+}
+h1{
+    color: white;
+    font-size: 40px;
+    line-height: 5px;
+}
+
+#menu{
+    float: right; /*meletakkan konten ke sebelah kanan*/
+}
+
+#content{
+    width: 550px;
+    border: solid burlywood 1px; /*solid membuat garis lurus*/
+    background-color: white;
+    margin: 10px 0 10px 0;
+    padding: 0 10px 0 10px;
+}
+
+#content p{
+    text-align: justify;
+}
+
+.gambar{
+    float: left;
+    border: solid burlywood 1px;
+    margin: 10px 10px 10px 10px
+}
+
+#footer{
+    border: solid burlywood 1px;
+    background-color: rgb(216, 115, 115);
+    padding: 10px 10px 10px 10px;
+    font-weight: bold;
+}
+
+.nav{
+    border: dashed burlywood 1px;
+    background-color: rgb(201, 78, 21);
+    margin: 10px 0 0 0; /*jarak batas dengan tepi*/
+    padding: 5px 5px 5px 5px; /*jarak tulisan dengan tepi*/
+}
+
+a:hover{ /*ketika mouse diletakkan diatas link warna akan berubah*/
+    color: rgb(0, 204, 255); 
+    text-decoration: underline; /*memunculkan underline saat kursor diarahkan. undrline bisa garis lurus atau titik-titik*/
+    text-decoration-style: dashed; /*underline menjadi ttitk titik*/
+}
+
+a{ /*menghilangkan underline*/
+    text-decoration: none;
+}
+
+ul{
+    list-style: none; /*menghilangkan tanda list*/
+}

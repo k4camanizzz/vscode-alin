@@ -1,0 +1,17 @@
+body{
+    font-family: arial;
+    background-color: antiquewhite;
+}
+.kotak{
+    width: 400px;
+    margin: auto;
+    background: yellow;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+button{
+    padding: 8px;
+    margin: 5px;
+    background-color: orangered;
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+    <head><title>link</title>
+    <style type="text/css">
+        a:link{
+            text-decoration: none;
+        } /*menghilangkan garis bawah atau underline*/
+            a:visited{
+                color: rgb(42, 71, 165);
+        } /* mengganti warna link sudah dikunjungi*/
+        a:hover{
+            color: bisque;
+            text-decoration: underline;
+        } /*ketika disorot dengan mouse atau ditekan warna akakn berubah mejadi bisque dan memunculkan underline diatas link nya*/
+        a:active{
+            color: rgb(131, 226, 43);
+        } /*menggubah warna pada link ketika di klik*/
+        
+        /*tombol dan buttom memakai class*/
+        .tombol{
+            display: inline-block;
+            background-color: rgb(207, 15, 15);
+            padding: 10px 20px 10px 20px;
+            border-radius: 10px ;
+            font-weight:bold
+            /*padding searah jaruh jam 10px atas, 20px kanan, 10px bawah, 20px kiri
+            margin top atas, right kanan, buttom bawah, left kiri*/
+        }
+    </style>
+    </head>
+    <body>
+        <p>Ini adalah link <a href="https://www.kompas.com/">kompas.com</a></p>
+        <a href="#" class="tombol">Tombol link</a>
+    </body>
+</html>
